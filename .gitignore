@@ -1,0 +1,32 @@
+# 認証情報・機密ファイル
+credentials.json
+service-account.json
+*.key
+*.pem
+.env
+.env.*
+
+# APIキー・トークン
+**/secrets/
+**/tokens/
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# エディタ
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node.js
+node_modules/
+package-lock.json
+
+# 一時ファイル
+*.tmp
+*.bak
+*.log
